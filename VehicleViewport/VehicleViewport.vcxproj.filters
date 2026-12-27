@@ -29,5 +29,8 @@
     <ClInclude Include="shaders\LoadShaders.h">
       <Filter>shaders</Filter>
     </ClInclude>
+    <ClInclude Include="main.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
